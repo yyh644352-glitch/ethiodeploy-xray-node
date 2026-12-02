@@ -1,0 +1,1 @@
+{"inbounds":[{"listen":"127.0.0.1","port":10000,"protocol":"vless","settings":{"clients":[{"flow":"","id":"696b4b20-d621-4c1c-abc8-57ae8b161549"}],"decryption":"none"},"streamSettings":{"network":"ws","wsSettings":{"path":"/ws-b82b21b6"}}}],"log":{"loglevel":"warning"},"outbounds":[{"protocol":"freedom","tag":"direct"}]}

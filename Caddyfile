@@ -1,0 +1,15 @@
+{
+	admin off
+}
+
+:{$PORT}
+
+log
+
+handle /ws-b82b21b6 {
+	reverse_proxy 127.0.0.1:10000
+}
+
+handle {
+	respond "ok" 200
+}
